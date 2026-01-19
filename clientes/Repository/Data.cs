@@ -11,6 +11,5 @@ namespace clientes.Repository
 
         public DbSet<User> Users { get; set; }
 
-
     }
 }
